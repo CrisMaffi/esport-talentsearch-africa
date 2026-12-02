@@ -311,12 +311,12 @@
       "id": 7,
       "round": 7,
       "name": "FINALE",
-      "track": "Sweden",
+      "track": "Sweden Gravendal",
       "country": "SE",
-      "lengthKm": 13,
+      "lengthKm": 12,
       "surface": "Snow",
       "notes": null,
-      "car": "Lancia Delta S4 Evo2 by Italtecnica 600hp",
+      "car": "Hyundai i20N Rally2",
       "format": "time_attack",
       "practiceStart": "2026-11-29T21:00:00.000Z",
       "practiceEnd": "2026-12-06T20:59:00.000Z",
@@ -370,12 +370,12 @@
     "id": 7,
     "round": 7,
     "name": "FINALE",
-    "track": "Sweden",
+    "track": "Sweden Gravendal",
     "country": "SE",
-    "lengthKm": 13,
+    "lengthKm": 12,
     "surface": "Snow",
     "notes": null,
-    "car": "Lancia Delta S4 Evo2 by Italtecnica 600hp",
+    "car": "Hyundai i20N Rally2",
     "format": "time_attack",
     "practiceStart": "2026-11-29T21:00:00.000Z",
     "practiceEnd": "2026-12-06T20:59:00.000Z",
@@ -386,5 +386,5 @@
     "pointsMultiplier": 1.5,
     "resultUrl": null
   },
-  "lastUpdated": "2026-11-30T18:41:19.887Z"
+  "lastUpdated": "2026-12-02T01:36:09.461Z"
 }

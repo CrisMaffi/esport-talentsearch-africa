@@ -323,7 +323,7 @@
       "startDate": "2026-12-06T21:00:00.000Z",
       "endDate": "2026-12-13T20:59:00.000Z",
       "status": "live",
-      "sourceStatus": "practice",
+      "sourceStatus": "time_attack",
       "pointsMultiplier": 1.5,
       "resultUrl": null
     }
@@ -382,9 +382,9 @@
     "startDate": "2026-12-06T21:00:00.000Z",
     "endDate": "2026-12-13T20:59:00.000Z",
     "status": "live",
-    "sourceStatus": "practice",
+    "sourceStatus": "time_attack",
     "pointsMultiplier": 1.5,
     "resultUrl": null
   },
-  "lastUpdated": "2026-12-02T01:36:09.461Z"
+  "lastUpdated": "2026-12-07T18:45:20.753Z"
 }

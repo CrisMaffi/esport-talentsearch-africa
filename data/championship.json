@@ -59,7 +59,7 @@
       "driver": "Simone Ferrari",
       "country": "GR",
       "racingNumber": 16,
-      "points": 93.5,
+      "points": 96.5,
       "wins": 1,
       "podiums": 4,
       "eventsEntered": 7,
@@ -95,7 +95,7 @@
       "driver": "Mike Gentile",
       "country": "ET",
       "racingNumber": 96,
-      "points": 65.5,
+      "points": 68.5,
       "wins": 0,
       "podiums": 3,
       "eventsEntered": 7,
@@ -131,7 +131,7 @@
       "driver": "Lukas Missailidis",
       "country": "GR",
       "racingNumber": 7,
-      "points": 30,
+      "points": 27,
       "wins": 0,
       "podiums": 0,
       "eventsEntered": 5,
@@ -143,7 +143,7 @@
       "driver": "Maxime Maffi",
       "country": "CH",
       "racingNumber": 11,
-      "points": 19,
+      "points": 16,
       "wins": 0,
       "podiums": 0,
       "eventsEntered": 2,
@@ -386,5 +386,5 @@
     "pointsMultiplier": 1.5,
     "resultUrl": null
   },
-  "lastUpdated": "2026-12-10T22:08:39.549Z"
+  "lastUpdated": "2026-12-11T23:00:23.636Z"
 }
